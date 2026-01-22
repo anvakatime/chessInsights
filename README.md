@@ -1,4 +1,4 @@
-# Opinionated
+# chessInsights
 
 TTNN
 =========
